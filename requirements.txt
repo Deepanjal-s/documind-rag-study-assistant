@@ -1,0 +1,7 @@
+streamlit>=1.50
+google-genai>=1.0
+pypdf>=4.0
+numpy>=1.26
+scikit-learn>=1.4
+python-dotenv>=1.0
+pytest>=8.0
