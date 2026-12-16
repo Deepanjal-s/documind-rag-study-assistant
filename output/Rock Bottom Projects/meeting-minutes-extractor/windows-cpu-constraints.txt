@@ -1,0 +1,4 @@
+torch==2.8.0
+torchaudio==2.8.0
+torchcodec==0.7.0
+pytorch-metric-learning==2.9.0

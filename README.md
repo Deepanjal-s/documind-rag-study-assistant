@@ -40,7 +40,7 @@ Built with **Retrieval-Augmented Generation (RAG)**: hybrid search (semantic vec
 
 - **Language:** Python 3.10+
 - **UI:** Streamlit
-- **LLM:** Google Gemini (`gemini-2.5-flash`, automatic fallback to other models)
+- **LLM:** Google Gemini (`gemini-3.5-flash`, automatic fallback to other models)
 - **Embeddings:** `gemini-embedding-001` (offline fallback: scikit-learn TF-IDF)
 - **Vector store & BM25:** implemented from scratch with NumPy
 - **PDF parsing:** pypdf

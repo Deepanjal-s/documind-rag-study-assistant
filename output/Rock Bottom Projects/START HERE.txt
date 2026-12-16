@@ -1,0 +1,36 @@
+ROCK BOTTOM PROJECTS - WINDOWS SETUP
+
+1. Copy this entire Rock Bottom Projects folder to your Windows PC, for example
+   to Documents. Keep the two project folders and launch files together.
+2. Install 64-bit Python 3.12 if it is missing:
+   https://www.python.org/downloads/windows/
+3. Double-click Start DocuMind.cmd or Start AI Meeting Minutes.cmd. Keep the
+   command window open. The first launch installs packages from the internet
+   and can take several minutes, especially for AI Meeting Minutes.
+   DocuMind: http://127.0.0.1:8501
+   AI Meeting Minutes: http://127.0.0.1:8502
+
+DOCUMIND
+Select Use the sample notes and click Build knowledge base. Try:
+"What are the four necessary conditions for deadlock?"
+The notes are in DocuMind\sample_docs. Without a Gemini API key, DocuMind
+can retrieve source passages. For generated responses and study aids, enter
+your own Gemini key in the app sidebar.
+
+AI MEETING MINUTES
+Install FFmpeg on the new PC and make sure ffmpeg -version works in a new
+command window. One option is: winget install --id Gyan.FFmpeg -e
+The pre-generated attendance-meeting demonstration is in
+meeting-minutes-extractor\uploads\meeting_minutes_streamlit.txt.
+Use meeting-minutes-extractor\uploads\Sample Attendance Meeting.wav
+to try a short synthetic recording, or upload your own audio.
+
+For audio processing, request access to the gated speaker model:
+https://huggingface.co/pyannote/speaker-diarization-community-1
+After setup, use Sign in to Hugging Face.cmd to enter your own read token.
+The first audio run downloads models and needs internet. Your Python
+environment, downloaded models and login stay on the target PC.
+
+If you move the folder after first launch, remove its .venv subfolders
+and launch again to build fresh environments at the new path.
+
